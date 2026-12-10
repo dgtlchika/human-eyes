@@ -37,6 +37,39 @@ Then I reset the starting point to "what are practitioners looking at?" — and:
 
 Angles that data exploration alone never produced came from the human eye.
 
+## Track record: a two-gate verdict
+
+Verified observations are classified on **two axes**, not one: whether the phenomenon is real,
+and whether any marginal value remains against the market / existing baselines.
+
+The second axis exists because a one-dimensional scoreboard is dishonest either way.
+An observation can be *real* and still be worthless as an edge — the market may already
+have priced it in. Counting it as a "hit" inflates the record; counting it as a "miss"
+denies that the practitioner's eye was right.
+
+Of the 51 observations whose verification is complete, the second axis gives:
+
+- **① Real & unpriced edge (adopted into the model): 7**
+- **② Real, but priced in — or marginal effect negligible (not adopted): 6**
+- **③ Phenomenon rejected: 8**
+- **④ Unmeasurable, kept separate: 14**
+- **Pending classification: 16**
+
+Two specimens of category ②:
+
+- **HE-5, the "race-day commitment signature"** — individual racers differ in how much
+  harder they commit at the start in the real race than in the exhibition run.
+  As a standalone law it survived a falsification test over 99,146 races.
+  But added to a residual model that already knows the market odds, its marginal
+  contribution was effectively zero. The phenomenon is real — and already in the price.
+- **The season-end × accident-rate borderline** — racers sitting near the accident-rate
+  cutoff late in a grading period do start measurably more conservatively
+  (+0.0228 s, statistically significant). The market, however, had already priced it in.
+
+The rule this enforces: **statistical significance alone never earns adoption.
+If the marginal contribution over the baseline is zero, the observation is recorded
+honestly as category ② and kept out of the model.**
+
 ## Usage
 
 Load `SKILL.md` as a skill for your agent, and have the agent use it at the start of research and deep-dives.
