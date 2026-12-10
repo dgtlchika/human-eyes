@@ -1,48 +1,47 @@
-# Human Eyes — 人の目
+# Human Eyes
 
-**データの前に、現場の目を。**
+**Before the data, the practitioner's eye.**
+（データの前に、現場の目を。）
 
-データは「測れるもの」しか映さない。
-でも現場で勝っている人は、データに列として存在しないものを見ていることがある。
+[日本語版 README](README.ja.md)
 
-Human Eyes は、AIエージェントの調査・分析の起点をデータではなく
-**実践者の観測**に置くためのスキルです。
+Data only reflects what can be measured.
+But people who win in the field are sometimes looking at things that do not exist as columns in the data.
 
-その仕事を一文で言えば、**日本語の曖昧な現場言葉を、検証できる形に翻訳する**ことです。
+Human Eyes is a skill that makes an AI agent start its research and analysis not from data,
+but from **practitioners' observations**.
 
-## 何をするスキルか
+In one sentence, its job is this: **Translating the vague language of the field into a form that can be verified.**（日本語の曖昧な現場言葉を、検証できる形に翻訳する）
 
-調査を始めるとき、エージェントに次の手順を強制します：
+## What this skill does
 
-1. **問いを変換する** — 「どうすれば勝てるか」ではなく「結果を出している人は、判断の瞬間に何を見ているか？」
-2. **実践者の観測を集める** — 本人の発信・解説・議論から、一次ソースで拾う
-3. **観測を棚卸しする** — 見ているもの／効くと信じている理由／本人の確信度
-4. **測れる形に翻訳する** — 観測を変数・条件・閾値の定義に落とす。翻訳できないものは「測れない」と明記して分離する（無理に数値化しない）
-5. **データと突き合わせる** — 一致／未検証／矛盾に分類する。矛盾がいちばんおいしい（実践者の錯覚か、データの欠落か）
-6. **仮説化して検証へ回す** — 優先順位は「実践者の確信度 × 測りやすさ」
+When research begins, the skill makes the agent follow these steps:
 
-## 生まれたきっかけ
+1. **Reframe the question** — Not "how do we win?", but "what are the people who get results looking at, at the moment they decide?"
+2. **Collect practitioners' observations** — Pick them up from primary sources: their own posts, explanations, and discussions
+3. **Take stock of the observations** — What they are looking at / why they believe it works / how confident they are
+4. **Translate into measurable form** — Reduce each observation to definitions of variables, conditions, and thresholds. Anything that cannot be translated is explicitly marked "unmeasurable" and set aside (never force it into numbers)
+5. **Cross-check against the data** — Classify each observation as consistent / unverified / contradictory. Contradictions are the most valuable (a practitioner's illusion, or a gap in the data?)
+6. **Turn them into hypotheses and send them to verification** — Priority is "practitioner's confidence × ease of measurement"
 
-競艇の勝ち方をデータだけで探索し、17,000通り以上の条件を試しても
-回収率100%を超える条件は見つかりませんでした。
+## How it was born
 
-そこで起点を「実践者は何を見ているか」に置き直したところ：
+Exploring how to win at boat racing (kyotei) with data alone, I tried more than 17,000 combinations of conditions,
+and never found one that pushed the return rate above 100%.
 
-- 「主要部品を交換した艇は、成績が落ちるのに市場が高く見る」という観測が、
-  統計的に有意な市場の値付けのずれとして裏付けられた
-- 「展示は絶対値ではなく、同じレースの中での相対で見る」という観測が、
-  新しい仮説の起点になった
-- 一方で「スリット写真で手の長さを見る」のような観測は測れる形に翻訳できず、
-  「測れない」と明記して分離した
+Then I reset the starting point to "what are practitioners looking at?" — and:
 
-データ探索だけでは出てこなかった切り口が、人の目から出てきました。
+- The observation "boats that had major parts replaced perform worse, yet the market rates them higher" was backed up as a statistically significant mispricing by the market
+- The observation "exhibition runs should be read relatively, within the same race, not as absolute values" became the starting point for new hypotheses
+- On the other hand, observations like "judging arm length from slit photos" could not be translated into measurable form, so they were explicitly marked "unmeasurable" and set aside
 
-## 使い方
+Angles that data exploration alone never produced came from the human eye.
 
-`SKILL.md` をエージェントのスキルとして読み込ませて、
-調査・深掘りの開始時に使わせてください。
-Claude Code / Codex 等の SKILL.md 形式に対応しています。
+## Usage
 
-## ライセンス
+Load `SKILL.md` as a skill for your agent, and have the agent use it at the start of research and deep-dives.
+It works with the SKILL.md format supported by Claude Code, Codex, and similar tools.
+
+## License
 
 MIT
